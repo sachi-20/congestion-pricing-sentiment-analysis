@@ -1,0 +1,26 @@
+# Environment variables
+.env
+
+# Data files
+*.csv
+*.zip
+
+# Jupyter notebooks
+*.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
